@@ -123,7 +123,14 @@ qDESVCnsEmEopOgzoVqcyQ==:eo4UDGleoSnBhgM:jFghr0wVIKolgfACz/tnq0/2hObCTV+z3sNJHIH
 ```
 
 ## 13. Screenshots
-*(Placeholder for UI screenshots: `screenshots/main_gui.png`, `screenshots/encryption_success.png`, `screenshots/integrity_failure.png`)*
+
+Here is the visual showcase of the application interface:
+
+### File Encryption View
+![File Encryption](screenshots/Encryption_functionality.png)
+
+### File Decryption View
+![File Decryption](screenshots/Decryption_Functionality.png)
 
 ## 14. Limitations
 - **No Password Recovery**: If a user forgets their password, the data is permanently lost.
